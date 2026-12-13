@@ -1,3 +1,3 @@
-# PvZ2C Dynamic files
+# PvZ2C RSB files
 
-Here are stored uncompressed dynamic.rsb.smf files of Plants vs. Zombies 2 Chinese edition. To view these, go to [releases](https://github.com/Archiver2c/pvz2c-dynamic/releases)
+Here are stored uncompressed .rsb.smf files of Plants vs. Zombies 2 Chinese edition. To view these, go to [releases](https://github.com/Archiver2c/pvz2c-dynamic/releases)
